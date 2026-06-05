@@ -1,29 +1,25 @@
-# Flutter Hello World 个性化示例
+# 创新实验 - 第3组 Flutter 项目仓库
 
-本示例用于创新实验第14周课堂任务。学生需要在能运行的 Flutter 项目中修改 `lib/main.dart`，做出自己的个性化 Hello World 页面。
+## 仓库结构
 
-## 运行
+本仓库按成员分文件夹组织，每位成员的个人 Flutter 项目放在各自的子目录中。
 
-```powershell
-flutter run
+```
+/
+├── 0107-曲冠衡/        # 曲冠衡的个人 Flutter 项目
+├── 1229-邱靖翔/        # 邱靖翔的个人 Flutter 项目
+└── README.md           # 本说明文件
 ```
 
-## 必做修改
+## 分支说明
 
-至少完成 4 处个性化修改：
+- **main**: 汇总所有成员的项目，每人一个子文件夹
+- **0107-曲冠衡-hello**: 曲冠衡的个人分支
+- **1229-邱靖翔-hello**: 邱靖翔的个人分支
 
-1. AppBar 标题；
-2. 页面提示语；
-3. 姓名、学号后四位或小组编号；
-4. 按钮文案、图标、颜色或布局；
-5. 点击按钮后的计数含义。
+## 提交规范
 
-## 提交
-
-```powershell
-git add lib/main.dart
-git commit -m "personalize flutter hello page"
-git push
-```
-
-课堂提交运行截图和 GitHub 提交记录截图。
+1. 每位组员在自己的分支上修改
+2. 通过 Pull Request 合并到 main
+3. 提交信息格式: `personalize flutter hello page`
+4. PR 标题写明姓名和任务内容

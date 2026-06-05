@@ -1,2 +1,21 @@
-.dart_tool/
+# Flutter SDK — NEVER commit
+flutter/
+flutter_*.zip
+
+# Local build artifacts
 build/
+.dart_tool/
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WorkBuddy
+.workbuddy/
